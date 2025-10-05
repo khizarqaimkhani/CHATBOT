@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khizar's WebDev Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <h1>Khizar’s ThinkSphere 🔮</h1>
+      <p>Your personal guide for HTML, CSS, and JavaScript!</p>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="bot-message">
+        Hello! 👋 I'm <strong>Khizar's Web Development Assistant.</strong><br>
+        Ask me anything about HTML, CSS, or JavaScript.
+      </div>
+    </div>
+
+    <div class="typing" id="typing">Typing...</div>
+
+    <div class="quick-questions">
+      <h3>Quick Questions:</h3>
+      <div class="question-buttons">
+        <button class="q-btn" onclick="quickQuestion('What is HTML?')">What is HTML?</button>
+        <button class="q-btn" onclick="quickQuestion('What is CSS?')">What is CSS?</button>
+        <button class="q-btn" onclick="quickQuestion('What is JavaScript?')">What is JavaScript?</button>
+        <button class="q-btn" onclick="quickQuestion('Explain the CSS Box Model')">CSS Box Model</button>
+      </div>
+    </div>
+
+    <div class="chat-input-container">
+      <input
+        type="text"
+        id="message"
+        placeholder="Ask me something about web development..."
+        onkeydown="sendMessage(event)"
+      />
+      <button class="send-btn" onclick="sendMessageButton()">Send</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
